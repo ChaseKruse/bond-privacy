@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bond — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    font: 17px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1c1720; background: #ffffff;
+    display: flex; justify-content: center;
+  }
+  main { max-width: 680px; width: 100%; }
+  h1 { font-size: 1.9rem; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
+  .updated { color: #7a7280; margin: 0 0 2rem; font-size: .95rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .3rem 0; }
+  a { color: #d6336c; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #eae4ef; background: #140c12; }
+    .updated { color: #a99fb0; }
+    a { color: #ff6b9d; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Bond — Privacy Policy</h1>
+  <p class="updated">Last updated: 2026-08-19</p>
+
+  <p>Bond (&ldquo;the app&rdquo;) is a personal messaging app that lets two people
+  send each other vibration patterns between paired Wear OS watches. This policy
+  explains what data the app handles and why.</p>
+
+  <h2>What we collect</h2>
+  <ul>
+    <li><strong>Anonymous account ID.</strong> When you open the app it signs you
+      in anonymously through Firebase Authentication, creating a random identifier.
+      We do <strong>not</strong> collect your name, email, phone number, or any
+      real-world identity.</li>
+    <li><strong>Notification token.</strong> A Firebase Cloud Messaging (FCM) token
+      for your device is stored so touches can be delivered to your watch. It is
+      not linked to your identity.</li>
+    <li><strong>Display name.</strong> A non-identifying default label (e.g.
+      &ldquo;Bond user&rdquo;).</li>
+    <li><strong>Pairing codes.</strong> A temporary 6-character code you generate to
+      pair with a partner. Codes expire after 5 minutes.</li>
+    <li><strong>Touch patterns.</strong> When you send a touch, the vibration
+      pattern (a compact encoded array) is transmitted to your paired partner.</li>
+  </ul>
+  <p>We do <strong>not</strong> collect location, contacts, photos, microphone, or
+  any content beyond the vibration patterns you choose to send.</p>
+
+  <h2>How it&rsquo;s used</h2>
+  <p>Data is used solely to pair two watches and to deliver vibration patterns
+  between paired partners. Touch patterns are visible only to you and the partner
+  you are paired with.</p>
+
+  <h2>Storage and retention</h2>
+  <ul>
+    <li>Data is stored using Google Firebase (Realtime Database, Authentication,
+      and Cloud Messaging) on Google&rsquo;s infrastructure.</li>
+    <li><strong>Sent touches are automatically deleted after 24 hours.</strong></li>
+    <li>Pairing codes expire after 5 minutes.</li>
+    <li>You can remove your data by deleting the app; contact us to have your
+      stored records (account node and pairing) erased.</li>
+  </ul>
+
+  <h2>Sharing</h2>
+  <p>We do not sell or share your data with third parties for advertising. Data is
+  processed only by Google Firebase as our backend provider, and vibration patterns
+  are shared only with the partner you explicitly pair with.</p>
+
+  <h2>Children&rsquo;s privacy</h2>
+  <p>The app is not directed to children under 13 and does not knowingly collect
+  data from them.</p>
+
+  <h2>Contact</h2>
+  <p>For questions or data-deletion requests, contact:
+  <a href="mailto:cskruse@proton.me">cskruse@proton.me</a></p>
+</main>
+</body>
+</html>
